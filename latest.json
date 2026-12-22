@@ -1,8 +1,8 @@
 {
- "ver": "2.0",
- "code": 20,
- "file": "YNNIA-Download-Manager-Android-2.0.apk",
- "size": 69500471,
- "sha256": "44688adf5c55a47f2596bf5da18df9a79142c077a51729f6ff221330f226fbad",
- "notes": "تصميم جديد كامل، ملفات وتورنت وقوائم انتظار، وتحكم من الكمبيوتر"
+ "ver": "2.1",
+ "code": 21,
+ "file": "YNNIA-Download-Manager-Android-2.1.apk",
+ "size": 69525047,
+ "sha256": "18ac5fe6478cbacdb395cd06f43c915688d43fe5f43e310c8bddc8e74c9acc8a",
+ "notes": "أجهزتي: اربط موبايلك مع كمبيوترك ولابتوبك، وابعت أمر تنزيل من أي جهاز للتاني"
 }
